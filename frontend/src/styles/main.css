@@ -1,0 +1,43 @@
+:root {
+  --bg: #0b0b0b;
+  --card: #121212;
+  --accent: #ffb300;
+  --muted: #bdbdbd;
+  --text: #ffffff;
+}
+
+/* Global app */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+  padding: 12px;
+}
+
+/* Pages */
+.page { padding-bottom: 80px; }
+
+/* Simple grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
